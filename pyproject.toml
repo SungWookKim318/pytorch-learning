@@ -6,6 +6,7 @@ dependencies = [
     "matplotlib>=3.11.2",
     "torch>=2.14.1",
     "torchvision>=0.29.1",
+    "unidecode>=1.4.0",
 ]
 
 [dependency-groups]
